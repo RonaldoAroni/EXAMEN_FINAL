@@ -1,0 +1,112 @@
+
+:root {
+  --color-primario: #5A00FF;
+  --color-secundario: #00D1FF;
+  --color-acento: #FF0080;
+  --color-oscuro: #0B0B0D;
+  --color-claro: #F8F9FF;
+
+  --gradiente-hero: linear-gradient(
+    135deg,
+    rgba(90, 0, 255, 0.8),
+    rgba(0, 209, 255, 0.6)
+  );
+}
+
+.hero {
+  background: url('../img/banner.jpg') center/cover no-repeat;
+  height: 70vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  animation: fadeInDown 1.2s ease-in-out;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 50vh;
+  }
+}
+
+/* Animación hero */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card-title {
+  color: var(--color-primario);
+  font-weight: 700;
+}
+
+.btn-primary {
+  background: var(--color-primario);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: var(--color-acento);
+  transform: scale(1.05);
+}
+
+.btn-light:hover {
+  transform: scale(1.05);
+}
+
+/* CTA final */
+.bg-primary {
+  background: var(--color-primario) !important;
+}
+
+.form-control:focus {
+  border-color: var(--color-acento);
+  box-shadow: 0 0 0 0.25rem rgba(255, 0, 128, 0.25);
+}
+
+
+footer {
+  background: var(--color-oscuro) !important;
+}
+
+
+section {
+  scroll-margin-top: 80px;
+}
+
+h2 {
+  color: var(--color-primario);
+  font-weight: 800;
+}
+
+/* Fondos suaves */
+.bg-light {
+  background: var(--color-claro) !important;
+}
